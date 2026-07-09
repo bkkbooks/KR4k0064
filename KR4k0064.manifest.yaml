@@ -1,0 +1,204 @@
+canonical_identifier: bkk:krp/KR4k0064/v1
+canonical_location: https://kanripo.org/bkk/KR4k0064/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0064_000.yaml, hash: 'sha256:c9b3078ed8bf3d11880b92f993a7eb80f26e2a4387f1b1fec7d6cfa1892a7bc5'}
+  - {seq: 1, filename: KR4k0064_001.yaml, hash: 'sha256:778457a0cb2c20ed811f88f9b35a26999e62431cf93a3e761ae2200372e7468d'}
+  - {seq: 2, filename: KR4k0064_002.yaml, hash: 'sha256:1e8e0f8b860546b87a8b6e5be62e3af96a07e8e7f99b72992524ae6347602b3d'}
+  - {seq: 3, filename: KR4k0064_003.yaml, hash: 'sha256:8bc82328268d355c2f5332d47de69049b285918dc6e22c91d19982143d87c809'}
+  - {seq: 4, filename: KR4k0064_004.yaml, hash: 'sha256:839546105dd07837dff2c958c636803755d04513992808bd1ae8dcc0885b4e13'}
+  - {seq: 5, filename: KR4k0064_005.yaml, hash: 'sha256:88392cc585a9a095fe37c568e405f1e20ceb76bfec3374bd8e76f998234f5321'}
+  - {seq: 6, filename: KR4k0064_006.yaml, hash: 'sha256:f75ff1b09995d08eebba1d3aa405629ff9b2292ef8d13c19da57c7e889e98c7e'}
+  - {seq: 7, filename: KR4k0064_007.yaml, hash: 'sha256:0c4b021910de045586621a2bc2d4920ac4410d411fe3097638ef9e615bc4d485'}
+  - {seq: 8, filename: KR4k0064_008.yaml, hash: 'sha256:d8014d65a2c4d21ff1f8e122d12d86c393675b9742b6f97ae10c2dc0c3580121'}
+  - {seq: 9, filename: KR4k0064_009.yaml, hash: 'sha256:5dc267b0e1802245664c0e549f5359f2b25e8de2de5a6ae9a78ff416c2a20877'}
+  - {seq: 10, filename: KR4k0064_010.yaml, hash: 'sha256:a2e0f531c42d5073f6e4b1bea2acd00c020333dfad91b3d4346a25e13edd6550'}
+  - {seq: 11, filename: KR4k0064_011.yaml, hash: 'sha256:2846af7f8ecdcf379b8f182a0090bb4030f803ebe9f2d3303263dc8dd53f3f62'}
+  - {seq: 12, filename: KR4k0064_012.yaml, hash: 'sha256:e1359d596df4d1a4306de178ae340b36c3cf965e9b62de9ef5b9b50d2c8d72b3'}
+  - {seq: 13, filename: KR4k0064_013.yaml, hash: 'sha256:83277b0a478c2ebea7160800a0a9098c50d9cd5b3ca9dd90cce2acfcc808ea61'}
+  - {seq: 14, filename: KR4k0064_014.yaml, hash: 'sha256:97181c49e73d78832da9a40a02d7c094bad0a8cb0c9afaa77c82271c13969443'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0064_000.markers.yaml, hash: 'sha256:359e45a168039efd218eaa923a05c40103fa2a575bb291801b3b05fbc846f7ac'}
+  - {seq: 1, role: markers, filename: assets/KR4k0064_001.markers.yaml, hash: 'sha256:11efc4fb81cd3d39097a854d051cac45741a11abd28a77741273ca20e411cdfc'}
+  - {seq: 2, role: markers, filename: assets/KR4k0064_002.markers.yaml, hash: 'sha256:bf3d807ad69e94f19923fb3c2735323fc348e32ef1ea959756c829ab3fb9e0c2'}
+  - {seq: 3, role: markers, filename: assets/KR4k0064_003.markers.yaml, hash: 'sha256:4559712c9b86638dd0dda87c18819cfdb5a73ce65c93cff5332418a4f8698c90'}
+  - {seq: 4, role: markers, filename: assets/KR4k0064_004.markers.yaml, hash: 'sha256:c29dd14ec2ee3ac1752b947c792e0c4051c7617fea97f91584a1e9ebd193e46d'}
+  - {seq: 5, role: markers, filename: assets/KR4k0064_005.markers.yaml, hash: 'sha256:bbc1a2a6a6aff0eb8575b5be8fda1aaa8b7e245eb794e0bb7908ed0d4102d7c5'}
+  - {seq: 6, role: markers, filename: assets/KR4k0064_006.markers.yaml, hash: 'sha256:11328a5f73bdda398136b7d0887c195eb9f41be31c5b0c8d494e7c1cd237ebe7'}
+  - {seq: 7, role: markers, filename: assets/KR4k0064_007.markers.yaml, hash: 'sha256:04c94516c6b72367bb3921e0557df217cf685d996461ea13689fc24a1846a20b'}
+  - {seq: 8, role: markers, filename: assets/KR4k0064_008.markers.yaml, hash: 'sha256:942e1a8ffe081adf4af40972c6065d67e99b206e8f951acdfd8b868818b87e41'}
+  - {seq: 9, role: markers, filename: assets/KR4k0064_009.markers.yaml, hash: 'sha256:ccaf88d2308459e51c0ac60e88fe359a96f589ade36ad71c1c949021d5eee7de'}
+  - {seq: 10, role: markers, filename: assets/KR4k0064_010.markers.yaml, hash: 'sha256:6e97f8ff2591f1522dc25d0ad2d1c8948b21e50cd6bbd9284e0b36f44276ba64'}
+  - {seq: 11, role: markers, filename: assets/KR4k0064_011.markers.yaml, hash: 'sha256:286e662014ec5f2d9ff85b7ea6fbf22580a0d0f0a58ffeb37e9e139c63b6523c'}
+  - {seq: 12, role: markers, filename: assets/KR4k0064_012.markers.yaml, hash: 'sha256:65e102f3c84392ecd85e638e1c80b0a0b9138068734f744d37b12bc8cf341011'}
+  - {seq: 13, role: markers, filename: assets/KR4k0064_013.markers.yaml, hash: 'sha256:19825369dc0bf33ade803740a79dcf5b1a858bea1485ce6a66dede174288d180'}
+  - {seq: 14, role: markers, filename: assets/KR4k0064_014.markers.yaml, hash: 'sha256:1091727c8f51133d70110543f3a508b3674fd28a43f55b15276d3722b58e5ab7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0064_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 160
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0064_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 10766
+  label: 第一回郭挺之榜前認子
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0064_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 13960
+  label: 第二回盧夢仙江上尋妻
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0064_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 15330
+  label: 第三回王本立天涯求父
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0064_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 12371
+  label: 第四回瞿鳳奴情愆死蓋
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0064_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 11426
+  label: 第五回莽書生強圖鴛侶
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0064_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 9626
+  label: 第六回乞丐婦重配鸞儔
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0064_kf_007-h.1
+    span:
+    - body
+    - 0
+    - 6683
+  label: 第七回感恩鬼三古傳題旨
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4k0064_kf_008-h.1
+    span:
+    - body
+    - 0
+    - 14027
+  label: 第八回貪婪漢六院賣風流
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4k0064_kf_009-h.1
+    span:
+    - body
+    - 0
+    - 15605
+  label: 第九回玉簫女再世玉環緣
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4k0064_kf_010-h.1
+    span:
+    - body
+    - 0
+    - 13723
+  label: 第十回王孺人離合團魚夢
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4k0064_kf_011-h.1
+    span:
+    - body
+    - 0
+    - 12110
+  label: 第十一回江都市孝婦屠身
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4k0064_kf_012-h.1
+    span:
+    - body
+    - 0
+    - 15378
+  label: 第十二回侯官縣烈女殲仇
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4k0064_kf_013-h.1
+    span:
+    - body
+    - 0
+    - 7300
+  label: 第十三回唐玄宗恩賜纊衣緣
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4k0064_kf_014-h.1
+    span:
+    - body
+    - 0
+    - 10465
+  label: 第十四回潘文子契合鴛鴦塚
+  type: section
+  level: 1
+metadata:
+  title: 石點頭
+  identifiers:
+    krp: KR4k0064
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0064.xml
+  edition:
+    short: bkk
+hash: sha256:e10d6ed8824bd73cacc133b265bc05c3d5452875319cfcc2d22cb5817b637d00
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0064/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 石點頭明天然癡叟著目錄第一回郭挺之榜前認子第二回盧夢仙江上尋妻第三回王本立天涯求父第四回瞿鳳奴情愆死蓋第五回莽書生強圖鴛侶第六回乞丐婦重配鶯儔第七回感恩鬼三古傳題旨第八回貪婪漢六院賣風流第九回玉簫女再世玉環緣第十回王孺人離合團魚夢第十一回江都市孝婦屠身第十二回侯官縣烈女殲仇第十三回唐玄宗恩賜纊衣緣第十四回潘文契合鴛鴦塚
+  hash: sha256:e9f8ec4294a436783d9fde8ca136373e9e4e0a716fe22aced784368ff507effb
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0064_kf_000-h.1}
+metadata:
+  title: 石點頭
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0064.xml
+hash: sha256:d119d8c2c3a1c7b7a4cfcb25d606c22bf47774179493b9ba4e50f408637f29fa
