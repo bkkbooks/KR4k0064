@@ -21,7 +21,7 @@ assets:
   - {seq: 13, filename: KR4k0064_013-kf.yaml, hash: 'sha256:e87e69114a9601c5ce67b0e4e7c84f43c81d0bee5211374b6161f8d2d1e53767'}
   - {seq: 14, filename: KR4k0064_014-kf.yaml, hash: 'sha256:c29be45062c1d7e923c22f6b0d3ab961350a8a5c45f9afdf3b409ce6f4982311'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4k0064_000-kf.markers.yaml, hash: 'sha256:76d20af40019ccaf2437a7d3971851a689337351c0b560030f744dc4bd9f2dfa'}
+  - {seq: 0, role: markers, filename: assets/KR4k0064_000-kf.markers.yaml, hash: 'sha256:3f0f978caef1979dfa87c5d19900bfbe2c9ff857d6f270a3ed5bfc06a2924813'}
   - {seq: 1, role: markers, filename: assets/KR4k0064_001-kf.markers.yaml, hash: 'sha256:8ffb7acf57241576ac678f385ebae9e911ac868033950d366c0d2a5c2effee1e'}
   - {seq: 2, role: markers, filename: assets/KR4k0064_002-kf.markers.yaml, hash: 'sha256:aef686bcfa2f52e2298a45d7e7f20ea9a75a1406c6751ee5814f2d841ecd3a04'}
   - {seq: 3, role: markers, filename: assets/KR4k0064_003-kf.markers.yaml, hash: 'sha256:88653e89dd76b7f9e61c9274b1e7959b33bd298c5e2edcbbd6a4c515f72e99c4'}
@@ -198,4 +198,4 @@ metadata:
     path: data/tls/KR4k0064.xml
   edition:
     short: kf
-hash: sha256:d90a6ce9a0f2de15df0587fe13edaa35495ef32bf604481e35cf28522f0013ee
+hash: sha256:8c76a4ab330c86d7dc75fb3d9f913f4d6395ba3f9ce9fb4d7140a1e7496ac70d
